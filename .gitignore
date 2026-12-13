@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Env & secrets
+.env
+.env.local
+
+# Traderie session data (browser profiles, cookies, artifacts) — never commit,
+# never shared with any other project.
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+
+*.log
+logs/
